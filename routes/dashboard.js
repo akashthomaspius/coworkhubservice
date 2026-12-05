@@ -2,7 +2,8 @@ const express = require('express');
 const router = express.Router();
 const { Client, Seat, Booking, Expense } = require('../models');
 const { protect, centerScope } = require('../middleware/auth');
-const { fn, col, sequelize, Op } = require('sequelize');
+const { sequelize } = require('../config/db');
+const { fn, col, Op } = require('sequelize');
 
 router.use(protect, centerScope);
 
